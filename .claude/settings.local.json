@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(extract-text \"C:\\\\Users\\\\ahnjs\\\\Downloads\\\\이랜드_판매대시보드_PRD_v1.2.docx\")",
+      "Bash(pandoc \"C:\\\\Users\\\\ahnjs\\\\Downloads\\\\이랜드_판매대시보드_PRD_v1.2.docx\" -t markdown)",
+      "Read(//c/Users/ahnjs/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/7e1de7f0-817f-425b-adb5-710ff8f76e39/c5b0b922-bd17-4d05-bf1c-938620fa66b0/skills/docx/**)",
+      "Bash(python scripts/office/unpack.py \"C:/Users/ahnjs/Downloads/이랜드_판매대시보드_PRD_v1.2.docx\" unpacked_prd/)",
+      "Bash(pip install *)",
+      "Bash(python -c ' *)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)"
+    ]
+  }
+}
