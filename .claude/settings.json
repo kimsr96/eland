@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "FILE=$(jq -r '.tool_input.file_path // .tool_response.filePath // empty' 2>/dev/null); if [ -n \"$FILE\" ]; then cd \"C:/dashboard/.claude/worktrees/vigorous-johnson-180b71\" && git add \"$FILE\" && git diff --cached --quiet || (git commit -m \"auto: update $(basename $FILE)\" && git push origin claude/vigorous-johnson-180b71); fi 2>/dev/null || true",
+            "statusMessage": "GitHub에 푸시 중..."
+          }
+        ]
+      }
+    ]
+  }
+}
